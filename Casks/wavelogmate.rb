@@ -1,6 +1,6 @@
 cask "wavelogmate" do
-  version "1.2.2"
-  sha256 "a315a7bd89a7fb2f23a76bc2b7973b29c3e922597ca95baf890a57a6b2e9c2a0"
+  version "1.2.3"
+  sha256 "c7982b140e73300d5ce7a2340f61ac461cb2585230e9fc703edbc2ff9b1e76c2"
 
   url "https://github.com/dl5mn/WaveLogMate/releases/download/v#{version}/WaveLogMate-v#{version}.dmg"
   name "WaveLogMate"
